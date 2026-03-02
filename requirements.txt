@@ -1,0 +1,6 @@
+geopandas>=1.1
+numpy>=2.0
+pandas>=2.0
+pyarrow>=22
+shapely>=2.0
+pytest>=9

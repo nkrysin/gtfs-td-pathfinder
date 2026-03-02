@@ -1,0 +1,118 @@
+# =========================================
+# Python general
+# =========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# Logs / temp / cache
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pid
+*.prof
+*.profile
+*.dat
+*.pickle
+*.coverage
+.coverage.*
+htmlcov/
+.cache/
+pytest_cache/
+.tox/
+.nox/
+
+# =========================================
+# Jupyter / IPython
+# =========================================
+.ipynb_checkpoints/
+*.ipynb_save
+*.nbconvert.ipynb
+*.out.ipynb
+
+# =========================================
+# Virtual environments
+# =========================================
+.venv/
+venv/
+env/
+env.bak/
+.env/
+.conda/
+.mamba/
+env.yml
+environment.yml~
+requirements.txt~
+
+# =========================================
+# IDEs and editors
+# =========================================
+# PyCharm / IntelliJ
+.idea/
+*.iml
+# VSCode
+.vscode/
+# JetBrains backups
+*.shelf/
+*.workspace.xml
+
+# =========================================
+# Project-specific
+# =========================================
+# Data and cache folders not to be committed
+data/
+data_raw/
+tmp/
+output/
+results/
+logs/
+cache/
+
+# =========================================
+# macOS system files
+# =========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# =========================================
+# Windows system files (for cross-platform dev)
+# =========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================================
+# Misc
+# =========================================
+*.csv~
+*.zip~
+*.tar.gz~
+*.old
+*.orig
+*.rej
+*.diff

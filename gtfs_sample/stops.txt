@@ -1,0 +1,8 @@
+"stop_id","stop_code","stop_name","stop_desc","stop_lat","stop_lon","location_type","parent_station","wheelchair_boarding","platform_code","level_id"
+"Stop_A","","A","Stop A","50.002000","11.000000",0,,0,"","2"
+"Stop_B","","B","Stop B","50.000000","11.003000",0,,0,"","3"
+"Stop_C","","C","Stop C","50.000000","11.000000",0,,0,"","4"
+"Stop_D","","D","Stop D","50.003000","11.003000",0,,0,"","5"
+"Stop_E","","E","Stop E","49.997500","11.002500",0,,0,"","6"
+"Stop_F","","F","Stop F","50.000449","11.000000",0,,0,"","7"
+"Stop_G","","G","Stop G","50.004500","10.997000",0,,0,"","8"
